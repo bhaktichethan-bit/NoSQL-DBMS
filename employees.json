@@ -1,0 +1,9 @@
+[
+ {"EmpId":10,"Name":"Rahul","Age":28,"Dept":"IT","Salary":70000,"Email-Id":"rahul@gmail.com"},
+ {"EmpId":11,"Name":"FEM","Age":30,"Dept":"HR","Salary":55000,"Email-Id":"abc@gmail.com"},
+ {"EmpId":12,"Name":"Priya","Age":25,"Dept":"IT","Salary":80000,"Email-Id":"priya@gmail.com"},
+ {"EmpId":13,"Name":"Amit","Age":35,"Dept":"Finance","Salary":45000,"Email-Id":"amit@gmail.com"},
+ {"EmpId":14,"Name":"Sneha","Age":27,"Dept":"HR","Salary":60000,"Email-Id":"sneha@gmail.com"},
+ {"EmpId":15,"Name":"Kiran","Age":32,"Dept":"IT","Salary":33000,"Email-Id":"kiran@gmail.com"},
+ {"EmpId":16,"Name":"Ravi","Age":40,"Dept":"Finance","Salary":25000,"Email-Id":"ravi@gmail.com"}
+]
